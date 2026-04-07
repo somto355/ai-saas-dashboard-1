@@ -63,7 +63,6 @@ The project demonstrates how a scalable AI SaaS product can be structured, inclu
 
 📦 Installation
 
-git clone https://github.com/your-username/ai-saas-dashboard.git
 cd ai-saas-dashboard
 npm install
 npm run dev
